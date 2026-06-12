@@ -99,6 +99,7 @@ A curated list of papers on **agentic video understanding** — LLM/VLM-powered 
 | #   | Paper                                         | Date    | arXiv                                          | Venue     | Summary                                                                                                                    |
 | --- | --------------------------------------------- | ------- | ---------------------------------------------- | --------- | -------------------------------------------------------------------------------------------------------------------------- |
 | 31  | **MINERVA** (Nagrani et al., Google DeepMind) | 2025-05 | [2505.00681](https://arxiv.org/abs/2505.00681) | ICCV 2025 | Hand-crafted reasoning traces (not just answers). Fine-grained evaluation of temporal localization, perception, and logic. |
+| 32  | **GameplayQA** (Wang et al., HATS-ICT) | 2026-03 | [2603.24329](https://arxiv.org/abs/2603.24329) | ACL 2026 | Diagnostic benchmark (~2.4K QA pairs, 15 task categories, 3 cognitive levels) for first-person/POV-synced multi-video understanding of multi-agent 3D gameplay. Tests perception and reasoning of agentic video systems over decision-dense, cross-video scenes. [[project]](https://hats-ict.github.io/gameplayqa/) [[data]](https://huggingface.co/datasets/wangyz1999/GameplayQA) |
 
 
 ## Cross-Cutting Themes
