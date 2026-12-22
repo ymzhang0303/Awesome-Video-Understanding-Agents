@@ -99,6 +99,7 @@ A curated list of papers on **agentic video understanding** — LLM/VLM-powered 
 | #   | Paper                                         | Date    | arXiv                                          | Venue     | Summary                                                                                                                    |
 | --- | --------------------------------------------- | ------- | ---------------------------------------------- | --------- | -------------------------------------------------------------------------------------------------------------------------- |
 | 31  | **MINERVA** (Nagrani et al., Google DeepMind) | 2025-05 | [2505.00681](https://arxiv.org/abs/2505.00681) | ICCV 2025 | Hand-crafted reasoning traces (not just answers). Fine-grained evaluation of temporal localization, perception, and logic. |
+| 32  | **IVG-Bench** (Zheng et al., Salesforce AI Research) | 2026-11 | [2611.08286](https://arxiv.org/abs/2611.08286) | ICLR 2027 | Closed-loop benchmark where visual assistants interact with simulated human users in cooking, household, and mobile-UI environments. Measures in-time task success, user-mistake detection recall, and interaction quality across 315 episodes. |
 
 
 ## Cross-Cutting Themes
